@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class JavaPractice5{
+public class IfElsePractice1{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 System.out.println("Are you a teenager? Enter your age: ");
