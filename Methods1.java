@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class MethodPractice{
+public class Methods1{
 public static Scanner scan = new Scanner(System.in);
 public static void main(String[] args){
 System.out.println("Enter three numbers seperated by returns: ");
