@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.*;
-public class PraticeDo{
+public class 2DArray1{
 public static void main(String[] args){
 Random rand = new Random();
 double [] [] nums = { //Number 1
