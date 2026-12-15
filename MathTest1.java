@@ -1,7 +1,7 @@
 //Cale Belford
 import java.util.Scanner;
 import javax.swing.JOptionPane;
-public class JavaPractice6A3{
+public class MathTest1{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 int count = 0;
