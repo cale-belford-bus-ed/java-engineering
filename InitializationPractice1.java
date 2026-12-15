@@ -1,6 +1,6 @@
 # java-engineering-projects
 //Cale Belford
-public class JavaPractice2{
+public class InitializationPractice1{
 public static void main(String[] args){
 //intitalize
 int roomNum = 203;
