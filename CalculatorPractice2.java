@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class BabyCalc{
+public class CalculatorPractice2{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 System.out.println("Welcome to the Baby Calculator!");
