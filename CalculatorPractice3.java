@@ -1,7 +1,7 @@
 //Cale belford
 import java.util.Scanner;
 import java.util.Random;
-public class BigCalc{
+public class CalculatorPratice3{
 public static Scanner scan = new Scanner(System.in);
 public static void main(String[] args){
 String ans;
