@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.*;
-public class ArrayListProject{
+public class ScrambleSolver{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 System.out.println("Welcome to the Word Scramble Solver!");
