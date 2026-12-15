@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class JavaPractice6A2{
+public class IncrementDecrement2{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 double tuition = 10000.00;
