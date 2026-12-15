@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class JavaPractice3{
+public class ScannerObjectPractice1{
 public static void main(String[] args){
 //Scan create the object
 Scanner scan = new Scanner(System.in);
