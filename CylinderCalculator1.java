@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class JavaPractice3b{
+public class CylinderCalculator1{
 public static void main(String [] args){
 //create the object
 Scanner scan = new Scanner(System.in);
