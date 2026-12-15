@@ -1,5 +1,5 @@
 //Cale Belford
-public class TwoDPractice2{
+public class 2DArray2{
 public static void main(String[] args){
 char[] key = {'D', 'B', 'D', 'C', 'C', 'D', 'A', 'E', 'A', 'D'};
 char[] [] students = {
