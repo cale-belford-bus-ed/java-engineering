@@ -1,7 +1,7 @@
 //Cale Belford
 import java.util.*;
 import java.text.DecimalFormat;
-public class ThanksGivingMealProj{
+public class ThanksgivingMeal{
 public static Scanner scan = new Scanner(System.in);
 public static Random rand = new Random();
 public static DecimalFormat f = new DecimalFormat(".00");
