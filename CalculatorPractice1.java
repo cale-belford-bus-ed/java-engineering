@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class Calculations{
+public class CalculatorPractice1{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 
