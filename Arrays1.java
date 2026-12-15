@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Scanner;
-public class JavaPractice7{
+public class Arrays1{
 public static void main(String[] args){
 String [] names = {"Cale", "Preston", "Olivia"};
 for(int i = 0; i < 3; i++){
