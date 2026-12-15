@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.Random;
-public class FlickerPhraseIncomplete{
+public class VoidMethods1{
 public static void main( String[] args )throws InterruptedException{
 Random rng = new Random();
 int r;
