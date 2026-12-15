@@ -1,6 +1,6 @@
 //Cale Belford
 import java.util.*;
-public class RecursionPractice{
+public class Recursion1{
 public static void main(String[] args){
 Scanner scan = new Scanner(System.in);
 System.out.println("Enter a word: ");
