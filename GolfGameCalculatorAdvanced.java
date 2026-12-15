@@ -1,6 +1,6 @@
 import java.util.Scanner; //import scanner objects
 import javax.swing.JOptionPane; //import pop-up objects
-public class ProjectDraft3{ //start class
+public class GolfGameCalculatorAdvanced{ //start class
 public static void main(String[] args){ //starts main method
 //Determine function
 String function = JOptionPane.showInputDialog("Which function would you like to use?
